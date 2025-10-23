@@ -1,0 +1,127 @@
+{
+  "cardBalance": 17.30,
+  "cardLimit": 1500,
+  "seasonStartDate": "2025-09-01",
+  "transactions": [
+    {
+      "id": 1,
+      "type": "credit",
+      "amount": 14.06,
+      "name": "Apple",
+      "description": "Card Number Used: Diana - Yesterday",
+      "date": "2025-10-22",
+      "pending": true,
+      "authorizedUser": "Diana",
+      "status": "Approved",
+      "cardType": "RBC Bank Debit Card"
+    },
+    {
+      "id": 2,
+      "type": "payment",
+      "amount": 174.00,
+      "name": "Payment",
+      "description": "From JPMorgan Chase Bank National Association",
+      "date": "2025-10-21",
+      "pending": false,
+      "authorizedUser": null,
+      "status": "Approved",
+      "cardType": "RBC Bank Debit Card"
+    },
+    {
+      "id": 3,
+      "type": "credit",
+      "amount": 3.24,
+      "name": "Apple",
+      "description": "Card Number Used: Diana - Tuesday",
+      "date": "2025-10-21",
+      "pending": false,
+      "authorizedUser": "Diana",
+      "status": "Approved",
+      "cardType": "RBC Bank Debit Card"
+    },
+    {
+      "id": 4,
+      "type": "payment",
+      "amount": 899.71,
+      "name": "Payment",
+      "description": "From JPMorgan Chase Bank National Association",
+      "date": "2025-10-20",
+      "pending": false,
+      "authorizedUser": null,
+      "status": "Approved",
+      "cardType": "RBC Bank Debit Card"
+    },
+    {
+      "id": 5,
+      "type": "payment",
+      "amount": 73.58,
+      "name": "Payment",
+      "description": "From JPMorgan Chase Bank National Association",
+      "date": "2025-10-19",
+      "pending": false,
+      "authorizedUser": null,
+      "status": "Approved",
+      "cardType": "RBC Bank Debit Card"
+    },
+    {
+      "id": 6,
+      "type": "credit",
+      "amount": 21.61,
+      "name": "IKEA",
+      "description": "Round Rock, TX",
+      "date": "2025-10-01",
+      "pending": false,
+      "authorizedUser": null,
+      "status": "Approved",
+      "cardType": "RBC Bank Debit Card"
+    },
+    {
+      "id": 7,
+      "type": "credit",
+      "amount": 75.58,
+      "name": "Target",
+      "description": "Cedar Park, TX",
+      "date": "2025-09-28",
+      "pending": false,
+      "authorizedUser": null,
+      "status": "Approved",
+      "cardType": "RBC Bank Debit Card"
+    },
+    {
+      "id": 8,
+      "type": "credit",
+      "amount": 7.50,
+      "name": "Airalo",
+      "description": "Online Purchase",
+      "date": "2022-05-26",
+      "pending": false,
+      "authorizedUser": null,
+      "status": "Approved",
+      "cardType": "RBC Bank Debit Card"
+    },
+    {
+      "id": 9,
+      "type": "payment",
+      "amount": 120.00,
+      "name": "Payment",
+      "description": "From JPMorgan Chase Bank National Association",
+      "date": "2025-09-15",
+      "pending": false,
+      "authorizedUser": null,
+      "status": "Approved",
+      "cardType": "RBC Bank Debit Card"
+    },
+    {
+      "id": 10,
+      "type": "credit",
+      "amount": 45.32,
+      "name": "Walmart",
+      "description": "Austin, TX",
+      "date": "2025-09-10",
+      "pending": false,
+      "authorizedUser": null,
+      "status": "Approved",
+      "cardType": "RBC Bank Debit Card"
+    }
+  ]
+}
